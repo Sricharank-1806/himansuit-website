@@ -1,0 +1,19 @@
+# Himansu IT Services Pvt Ltd
+
+> Software delivery with no surprises. Hyderabad-based software engineering company serving India, the US, Australia and New Zealand. Rescues late or failing software projects, modernises .NET applications onto Microsoft Azure, migrates legacy ERP systems, builds custom software and AI agents, and provides dedicated engineering teams. Led by founder and Managing Director Sricharan (29+ years in technology delivery, PMP, Microsoft Azure Administrator AZ-104, led teams of up to 90 at multinational companies).
+
+## Services
+- [Delivery rescue](https://www.himansuit.com/delivery-rescue.html): independent delivery audit, 30-day recovery, delivery takeover, and rescue of apps built with AI coding tools
+- [AI-assisted, engineer-led development](https://www.himansuit.com/services.html#ai-approach): AI for routine work, senior engineers for architecture, complex logic and review
+- Commitment: risks to date, scope or budget raised with the client within 72-96 hours, with options
+- [.NET & Azure modernisation and ERP migration](https://www.himansuit.com/dotnet-azure.html)
+- [All services](https://www.himansuit.com/services.html): custom software, AI agents, dedicated teams, Azure DevOps, consulting
+
+## Company
+- [About](https://www.himansuit.com/about.html): group company of Apachita Bio Aggregators Pvt Ltd; D&B registered
+- [Leadership](https://www.himansuit.com/leadership.html)
+- [Careers](https://www.himansuit.com/careers.html): servant leadership, situational leadership, psychological safety
+- [Products](https://www.himansuit.com/products.html): MentorBridge (live), Apachita AI supply-chain platform; PaMiO and InstEMI in development
+- [Industries](https://www.himansuit.com/industries.html)
+- [FAQ](https://www.himansuit.com/insights.html)
+- [Contact](https://www.himansuit.com/contact.html): info@himansuit.com, +91 98855 71274 (phone and WhatsApp), Hyderabad, India
